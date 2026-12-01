@@ -1198,5 +1198,9 @@
     "{{value}} (historical)": "{{value}} (historisk)",
     "↑ Improving": "↑ Stigende",
     "↓ Declining": "↓ Faldende",
-    "→ Stable": "→ Stabil"
+    "→ Stable": "→ Stabil",
+    "{{amount}} remained locked in pots that had not reached their access age.": "{{amount}} forblev låst i beholdninger, der endnu ikke var nået den alder, hvor de kunne tilgås.",
+    "{{categoryName}} budget copied until year end.": "{{categoryName}} budgettet kopieret indtil årets udgang.",
+    "{{count}} scheduled transactions included_one": "{{count}} planlagt transaktion inkluderet",
+    "{{count}} scheduled transactions included_other": "{{count}} planlagte transaktioner inkluderet"
 }
