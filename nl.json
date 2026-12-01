@@ -1655,5 +1655,7 @@
     "A higher Age of Money means you're spending older money, which indicates you're living on last month's income rather than paycheck-to-paycheck. An age of 30 days or more is considered ideal—it means you're typically spending money you earned a month ago.": "Een hogere Geldleeftijd betekent dat je ouder geld uitgeeft, wat aangeeft dat je leeft van het inkomen van vorige maand in plaats van van de hand in de tand. Een leeftijd van 30 dagen of meer wordt als ideaal beschouwd: dit betekent dat je doorgaans geld uitgeeft dat je een maand geleden hebt verdiend.",
     "Add space between amount and symbol": "Voeg ruimte toe tussen het bedrag en symbool",
     "{{currency1}} to {{currency2}}": "{{currency1}} naar {{currency2}}",
-    "\"before\" or \"after\" (optional, uses app settings)": "\"voor\" of \"na\" (optioneel, gebruikt applicatie-instellingen)"
+    "\"before\" or \"after\" (optional, uses app settings)": "\"voor\" of \"na\" (optioneel, gebruikt applicatie-instellingen)",
+    "(decreased by {{amount}} per week)": "(gedaald met {{amount}} per week)",
+    "{{amount}} of that was one-off withdrawals.": "{{amount}} daarvan bestond uit eenmalige afschrijvingen."
 }
