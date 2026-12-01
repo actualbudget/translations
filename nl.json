@@ -1643,7 +1643,7 @@
     "Age of Money: {{days}} days": "Leeftijd van het geld: {{days}} dagen",
     "Allow early spending": "Vroegtijdige besteding toestaan",
     "An error occurred while setting the secret. Please try again. (ref: {{error}})": "Er is een fout opgetreden bij het instellen van het geheim. Probeer het nog eens. (ref: {{error}})",
-    "Budget {{percent}}% of total income this month": "Budget: {{percent}}% van het totale inkomen van deze maand",
+    "Budget {{percent}}% of total income this month": "Budget {{percent}}% van totale inkomen afgelopen maand",
     "Budget analysis": "Begrotingsanalyse",
     "Budget Analysis": "Begrotingsanalyse",
     "Budget automation": "Budgetautomatisering",
