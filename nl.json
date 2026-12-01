@@ -1657,5 +1657,9 @@
     "{{currency1}} to {{currency2}}": "{{currency1}} naar {{currency2}}",
     "\"before\" or \"after\" (optional, uses app settings)": "\"voor\" of \"na\" (optioneel, gebruikt applicatie-instellingen)",
     "(decreased by {{amount}} per week)": "(gedaald met {{amount}} per week)",
-    "{{amount}} of that was one-off withdrawals.": "{{amount}} daarvan bestond uit eenmalige afschrijvingen."
+    "{{amount}} of that was one-off withdrawals.": "{{amount}} daarvan bestond uit eenmalige afschrijvingen.",
+    "Balance Forecast": "Saldo-prognose",
+    "Balance Forecast Report": "Rapport met balansprognose",
+    "Boolean reconciled status. TRUE if transaction is reconciled, FALSE otherwise.": "Booleaanse afstemmingsstatus. TRUE als de transactie is afgestemd, anders FALSE.",
+    "Budget {{percent}}% of available funds to budget last month": "Budget {{percent}}% van de beschikbare middelen ten opzichte van te budgetteren bedrag van vorige maand"
 }
