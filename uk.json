@@ -1967,5 +1967,18 @@
     "forget": "Забути",
     "There was an error forgetting the location. Please try again.": "Не вдалося видалити місце розташування. Будь ласка, спробуйте ще раз.",
     "category group": "група категорій",
-    "Category group": "Група категорій"
+    "Category group": "Група категорій",
+    "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)_one": "У вас є {{count}} транзакція без категорії (<3>{{amount}}</3>)",
+    "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)_other": "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)",
+    "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)_few": "У вас є {{count}} транзакції без категорії (<3>{{amount}}</3>)",
+    "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)_many": "У вас є {{count}} транзакцій без категорії (<3>{{amount}}</3>)",
+    "Client version": "Версія клієнта",
+    "Notifications": "Сповіщення",
+    "Filter tags…": "Фільтрувати теги…",
+    "Color": "Колір",
+    "Colors": "Кольори",
+    "Color, {{color}}": "Колір, {{color}}",
+    "Theme default": "Тема за замовчуванням",
+    "Color, theme default": "Колір, тема за замовчуванням",
+    "No tags yet.": "Ще немає тегів."
 }
