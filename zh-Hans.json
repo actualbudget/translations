@@ -1472,7 +1472,7 @@
     "{{amount}} / month": "{{amount}} / 月",
     "{{amount}} / week": "{{amount}} / 周",
     "(decreased by {{amount}})": "(减少了 {{amount}})",
-    "{{categoryName}} budget copied until year end.": "{{categoryName}} 预算已复制到年底。",
+    "{{categoryName}} budget copied until year end.": "已将 {{categoryName}} 的预算复制到年底。",
     "{{count}} scheduled transactions included in this date range_other": "此日期范围内包含 {{count}} 条定期交易",
     "{{percent}}% must be between 0 and 100": "{{percent}}% 必须介于 0 到 100 之间",
     "{{provider}} menu": "{{provider}} 菜单",
@@ -1491,5 +1491,5 @@
     "\"before\" or \"after\" (optional, uses app settings)": "“之前”或“之后”（可选，使用 app 设置）",
     "(increased by {{amount}} per week)": "(每周增加 {{amount}})",
     "{{amount}} remained locked in pots that had not reached their access age.": "{{amount}} 仍锁定在尚未达到可访问年龄的账户中。",
-    "{{appName}} is a budgeting app that helps you understand exactly where your money goes. This short tour walks you through the basics. It only takes a couple of minutes, and you can leave at any time and replay it later from the Help menu.": "{{appName}} 是一款预算应用，帮助您清楚了解每一笔钱的去向。这段简短的导览将带您了解基本功能。只需几分钟，您可以随时退出，之后也可从“帮助”菜单中重新播放。"
+    "{{appName}} is a budgeting app that helps you understand exactly where your money goes. This short tour walks you through the basics. It only takes a couple of minutes, and you can leave at any time and replay it later from the Help menu.": "{{appName}} 是一款预算记账应用，帮你清楚地了解钱到底都花在了哪里。这个简短的引导教程会带你了解基本用法——只需几分钟，你可以随时退出，之后也可以在“帮助”菜单里重新观看。"
 }
