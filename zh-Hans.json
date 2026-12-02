@@ -1499,5 +1499,14 @@
     "active in {{count}} scopes_one": "active in {{count}} scopes",
     "active in {{count}} scopes_other": "在{{count}}个域内启用",
     "Active in {{count}} scopes_one": "Active in {{count}} scopes",
-    "Active in {{count}} scopes_other": "在{{count}}个域内启用"
+    "Active in {{count}} scopes_other": "在{{count}}个域内启用",
+    "{{count}} scheduled transactions included_one": "{{count}} scheduled transactions included",
+    "{{count}} scheduled transactions included_other": "包含 {{count}} 笔定期交易",
+    "{{current}} of {{total}}": "{{current}} 共 {{total}}",
+    "{{displayMonth}} budgets have all been set to {{months}} month average.": "{{displayMonth}} 的预算已全部设为 {{months}} 个月的平均值。",
+    "{{displayMonth}} budgets have all been set to yearly average.": "{{displayMonth}} 的预算均已设置为年度平均值。",
+    "{{failedCount}} of {{total}} scenarios ran out of money at age {{age}}": "{{total}} 个场景中有 {{failedCount}} 个在 {{age}} 岁时资金耗尽",
+    "{{share}}% cash": "{{share}}% 现金",
+    "{{share}}% stocks": "{{share}}% 股票",
+    "{{stream}} pays <3><0>{{amount}}</0></3> a year, so no more than that - less any tax, unless Before tax is ticked - can be paid in from it.": "{{stream}} 每年支付 <3><0>{{amount}}</0></3>，因此从中支付的金额不能超过该数额——需扣除任何税款，除非勾选了“税前”——方可存入。"
 }
