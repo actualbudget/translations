@@ -1491,5 +1491,13 @@
     "\"before\" or \"after\" (optional, uses app settings)": "“之前”或“之后”（可选，使用 app 设置）",
     "(increased by {{amount}} per week)": "(每周增加 {{amount}})",
     "{{amount}} remained locked in pots that had not reached their access age.": "{{amount}} 仍锁定在尚未达到可访问年龄的账户中。",
-    "{{appName}} is a budgeting app that helps you understand exactly where your money goes. This short tour walks you through the basics. It only takes a couple of minutes, and you can leave at any time and replay it later from the Help menu.": "{{appName}} 是一款预算记账应用，帮你清楚地了解钱到底都花在了哪里。这个简短的引导教程会带你了解基本用法——只需几分钟，你可以随时退出，之后也可以在“帮助”菜单里重新观看。"
+    "{{appName}} is a budgeting app that helps you understand exactly where your money goes. This short tour walks you through the basics. It only takes a couple of minutes, and you can leave at any time and replay it later from the Help menu.": "{{appName}} 是一款预算记账应用，帮你清楚地了解钱到底都花在了哪里。这个简短的引导教程会带你了解基本用法——只需几分钟，你可以随时退出，之后也可以在“帮助”菜单里重新观看。",
+    "A share of this month's or last month's income.": "本月或上月的收入中的一部分。",
+    "<0><0>How are \"Average\" and \"Spent Average MTD\" calculated?</0></0><1>They are both the average cumulative spending by day for the selected average range before the selected \"compare\" month.</1>": "<0><0>“平均支出”和“本月平均支出”是如何计算的？</0></0><1>它们都是所选“比较”月份之前，所选平均范围内的日均累计支出。</1>",
+    "A weekly or daily cap is multiplied by the number of weeks or days in the month, so the effective monthly cap changes with each month. For example, a {{weekly}}/week cap caps the balance at {{fourWeeks}} in months with 4 weeks and {{fiveWeeks}} in months with 5.": "每周或每日限额乘以该月的周数或天数，因此有效的月度限额会随每个月而变化。例如，{{weekly}}/周的限额在 4 周的月份中将余额限制在{{fourWeeks}}，在 5 周的月份中将余额限制在{{fiveWeeks}}。",
+    "Account balance as of the date of the transaction, excluding the transaction amount. Use for calculations and comparisons.\n\nExample: =IF(balance < 0, \"Negative Balance\", \"Positive Balance\")": "截至交易日期的账户余额，不包含交易金额。用于计算和比较。\n\n示例：=IF(balance < 0, \"Negative Balance\", \"Positive Balance\")",
+    "active in {{count}} scopes_one": "active in {{count}} scopes",
+    "active in {{count}} scopes_other": "在{{count}}个域内启用",
+    "Active in {{count}} scopes_one": "Active in {{count}} scopes",
+    "Active in {{count}} scopes_other": "在{{count}}个域内启用"
 }
