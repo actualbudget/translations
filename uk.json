@@ -1137,7 +1137,7 @@
     "Select language": "Обрати мову",
     "Run Rules": "Застосувати правила",
     "Text Widget": "Текстовий віджет",
-    "System default": "Стандартні налаштування системи",
+    "System default": "За замовчуванням",
     "Cover overbudgeted": "Покрити перевищення бюджету",
     "Export transactions": "Експорт транзакцій",
     "No account": "Без рахунку",
@@ -1980,5 +1980,12 @@
     "Color, {{color}}": "Колір, {{color}}",
     "Theme default": "Тема за замовчуванням",
     "Color, theme default": "Колір, тема за замовчуванням",
-    "No tags yet.": "Ще немає тегів."
+    "No tags yet.": "Ще немає тегів.",
+    "Symbol position": "Позиція символу",
+    "Tag name": "Назва тегу",
+    "Tag \"{{name}}\" deleted": "Тег \"{{name}}\" видалено",
+    "Tag \"{{name}}\" saved": "Тег \"{{name}}\" збережено",
+    "Tag \"{{name}}\" created": "Тег \"{{name}}\" створено",
+    "A tag with this name already exists.": "Тег з такою назвою вже існує.",
+    "A hidden tag with this name already exists.": "Прихований тег з такою назвою вже існує."
 }
