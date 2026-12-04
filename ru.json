@@ -1464,7 +1464,6 @@
     "Your budget is hosted on a server, making it accessible for download on your devices.<1></1>Would you like to duplicate this budget for all your devices or keep it stored locally on this device?": "Ваш бюджет хранится на сервере, что делает его доступным для загрузки на ваши устройства.<1></1>Хотите ли вы продублировать этот бюджет для всех ваших устройств или сохранить его локально на этом устройстве?",
     "Your current age": "Ваш текущий возраст",
     "Your encryption key need to be reset": "Ваш ключ шифрования необходимо сбросить.",
-    "Your environment does not support SharedArrayBuffer. You may experience data loss or degraded functionality. Click to learn more.": "Ваша среда не поддерживает SharedArrayBuffer. Вы можете столкнуться с потерей данных или ухудшением функциональности. Нажмите, чтобы узнать больше.",
     "Your files won't be moved. You can manually move them to the folder.": "Ваши файлы не будут перемещены. Вы можете вручную переместить их в папку.",
     "Your finances - made simple": "Ваши финансы – это просто",
     "Your percent automations add up to more than 100% and will be capped at 100%.": "Ваш процент автоматизации в сумме превышает 100 % и будет ограничен 100 %.",
