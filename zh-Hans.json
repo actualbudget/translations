@@ -1509,5 +1509,5 @@
     "{{share}}% cash": "{{share}}% 现金",
     "{{share}}% stocks": "{{share}}% 股票",
     "{{stream}} pays <3><0>{{amount}}</0></3> a year, so no more than that - less any tax, unless Before tax is ticked - can be paid in from it.": "{{stream}} 每年支付 <3><0>{{amount}}</0></3>，因此从中支付的金额不能超过该数额——需扣除任何税款，除非勾选了“税前”——方可存入。",
-    "(decreased by {{amount}} per week)": "（每周减少{{amount}}）"
+    "(decreased by {{amount}} per week)": "（每周{{amount}}减少）"
 }
