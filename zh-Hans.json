@@ -1471,7 +1471,7 @@
     "{{amount}} / day": "{{amount}} / 天",
     "{{amount}} / month": "{{amount}} / 月",
     "{{amount}} / week": "{{amount}} / 周",
-    "(decreased by {{amount}})": "(减少了 {{amount}})",
+    "(decreased by {{amount}})": "（从{{amount}}减少了）",
     "{{categoryName}} budget copied until year end.": "已将 {{categoryName}} 的预算复制到年底。",
     "{{count}} scheduled transactions included in this date range_other": "此日期范围内包含 {{count}} 条定期交易",
     "{{percent}}% must be between 0 and 100": "{{percent}}% 必须介于 0 到 100 之间",
