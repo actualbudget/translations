@@ -223,5 +223,6 @@
     "{{amount}} / day": "{{amount}} / den",
     "{{amount}} / month": "{{amount}} / měsíc",
     "{{amount}} / week": "{{amount}} / týden",
-    "{{amount}} remained locked in pots that had not reached their access age.": "{{amount}} zůstalo uzamčeno v obálkách, které nedosáhly věku přístupu."
+    "{{amount}} remained locked in pots that had not reached their access age.": "{{amount}} zůstalo uzamčeno v obálkách, které nedosáhly věku přístupu.",
+    "\"before\" or \"after\" (optional, uses app settings)": "\"před\" nebo \"po\" (volitelné, používá nastavení aplikace)"
 }
