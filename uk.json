@@ -1938,7 +1938,6 @@
     "Failed to export budget analysis.": "Не вдалося експортувати аналіз бюджету.",
     "Monte Carlo analysis": "Аналіз Монте-Карло",
     "Monte Carlo Analysis": "Аналіз Монте-Карло",
-    "Monte Carlo Analysis Report": "Звіт Аналіз Монте-Карло",
     "In order to enable bank sync via Enable Banking (for EU banks) you will need to create application credentials. This can be done by creating an account at <2>Enable Banking</2>.": "Щоб увімкнути синхронізацію з банками через Enable Banking (для банків ЄС), потрібно створити облікові дані застосунку. Для цього зареєструйте обліковий запис на сайті <2>Enable Banking</2>.",
     "Error when trying to contact Akahu": "Помилка під час спроби зв’язатися з Akahu",
     "In order to enable bank sync via Akahu (only for New Zealand banks), you will need to create a token. This can be done by creating an account with <2>Akahu</2>.": "Щоб увімкнути синхронізацію з банками через Akahu (лише для банків Нової Зеландії), потрібно створити токен. Для цього зареєструйте обліковий запис на платформі <2>Akahu</2>.",
