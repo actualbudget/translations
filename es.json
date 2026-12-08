@@ -1224,7 +1224,7 @@
     "Failed to delete payee. Please try again.": "No se ha podido eliminar el beneficiario. Inténtalo de nuevo.",
     "Failed to delete rule. Please try again.": "Fallo al eliminar la regla. Por favor, inténtelo de nuevo.",
     "Failed to delete schedule. Please try again.": "Fallo al eliminar la suscripción. Por favor, inténtelo de nuevo.",
-    "Failed to update payee. Please try again.": "Fallo al actualizar el beneficiario. Por favor, inténtelo de nuevo.",
+    "Failed to update payee. Please try again.": "No se ha podido actualizar el beneficiario. Inténtalo de nuevo.",
     "File path copied to clipboard": "Ruta del fichero copiada al portapapeles",
     "Font size:": "Tamaño de la fuente:",
     "Go to budget": "Ir al presupuesto",
@@ -1745,7 +1745,7 @@
     "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)_one": "Usted tiene {{count}} transacción sin categorizar (<3>{{amount}}</3>)",
     "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)_many": "Usted tiene {{count}} transacciones sin categorizar (<3>{{amount}}</3>)",
     "You have {{count}} uncategorized transactions (<3>{{amount}}</3>)_other": "Usted tiene {{count}} transacciones sin categorizar (<3>{{amount}}</3>)",
-    "Rollover overspending": "Exceso de gasto por prórroga",
+    "Rollover overspending": "Prorrogar el sobregasto",
     "Add balance limit": "Añade un limite de saldo",
     "Budget analysis": "Análisis del presupuesto",
     "category group": "grupo de categorías",
@@ -1956,5 +1956,6 @@
     "Account name": "Nombre de la cuenta",
     "<0>Update Actual to see the latest notifications.</0> This version can't read the newest notifications format.": "<0>Actualiza Actual para ver las notificaciones más recientes.</0> Esta versión no puede leer el nuevo formato de notificaciones.",
     "(decreased by {{amount}} per week)": "(reducido en {{amount}} cada semana)",
-    "(increased by {{amount}} per week)": "(aumentado en {{amount}} cada semana)"
+    "(increased by {{amount}} per week)": "(aumentado en {{amount}} cada semana)",
+    "Opening balance with extracted parameters from {{queryName}}.": "Saldo inicial con los parámetros extraídos de {{queryName}}."
 }
