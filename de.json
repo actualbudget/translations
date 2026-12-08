@@ -979,7 +979,6 @@
     "Unable to enable OpenID. Please update the config.json file in this case.": "OpenID konnte nicht aktiviert werden. Bitte aktualisiere in diesem Fall die config.json-Datei.",
     "You can also <2>force close</2> the account which will delete it and all its transactions permanently. Doing so may change your budget unexpectedly since money in it may vanish.": "Du kannst die Schließung des Kontos auch <2>erzwingen</2>, wodurch es und alle damit verbundenen Transaktionen dauerhaft gelöscht werden. Dies könnte dein Budget unerwartet ändern, da darin enthaltenes Geld verschwinden könnte.",
     "Uncategorized & Off budget": "Nicht kategorisiert & außerhalb des Budgets",
-    "View {{name}} transactions": "{{name}} Transaktionen ansehen",
     "User Access": "Benutzerzugriff",
     "We had an unknown problem opening \"{{id}}\".": "Wir hatten ein unbekanntes Problem beim Öffnen von “{{id}}”.",
     "You are about to change Actual's data directory from:": "Du bist dabei, das Datenverzeichnis von Actual zu ändern von:",

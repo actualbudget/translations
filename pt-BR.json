@@ -1058,7 +1058,6 @@
     "Hide": "Ocultar",
     "Available funds": "Recursos disponíveis",
     "Mark as completed": "Marcar como concluído",
-    "View {{name}} transactions": "Ver transações {{name}}",
     "Fixed {{count}} transfers._one": "Transferência fixa de {{count}}.",
     "Fixed {{count}} transfers._many": "Transferências fixas de {{count}}.",
     "Fixed {{count}} transfers._other": "Transferências fixas de {{count}}.",

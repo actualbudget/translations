@@ -1089,7 +1089,6 @@
     "Use Memo as a fallback for empty Payees": "ใช้ Memo เป็นทางเลือกสำหรับผู้รับเงินที่ว่างเปล่า",
     "User Access": "การเข้าถึงของผู้ใช้",
     "User Access Management": "การจัดการการเข้าถึงของผู้ใช้",
-    "View {{name}} transactions": "ดูธุรกรรม {{name}}",
     "Users with the Basic role can create new budgets and be invited to collaborate on budgets created by others.": "ผู้ใช้ที่มีบทบาทพื้นฐานสามารถสร้างงบประมาณใหม่และได้รับเชิญให้ทำงานร่วมกันในงบประมาณที่สร้างโดยผู้อื่นได้",
     "View current month": "ดูเดือนปัจจุบัน",
     "<0>Actual's data directory</0> <2><0>where your files are stored</0></2>": "<0>ไดเรกทอรีข้อมูลของ Actual</0> <2><0>ที่เก็บไฟล์ของคุณ</0></2>",

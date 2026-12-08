@@ -661,7 +661,6 @@
     "View transactions": "Vis transaktioner",
     "View schedule": "Vis tidsplan",
     "View file list": "Vis filliste",
-    "View {{name}} transactions": "Vis {{name}} transaktioner",
     "Value for out rows, e.g: 'Credit'": "Værdi for udgående rækker, f.eks. \"Kredit\"",
     "Users with the Basic role can create new budgets and be invited to collaborate on budgets created by others.": "Brugere med Basal-rollen kan oprette nye budgetter og blive inviteret til at samarbejde på andres budgetter.",
     "Updated transaction. You can update it, import it again, or skip it.": "Opdateret transaktion. Du kan opdatere den, importere den igen, eller spring over den.",

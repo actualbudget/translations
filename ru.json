@@ -1512,7 +1512,6 @@
     "Value to return when true": "Возвращаемое значение, если оно истинно",
     "Variable with value: {{value}}": "Переменная со значением: {{value}}",
     "Variables": "Переменные",
-    "View {{name}} transactions": "Просмотр {{name}} транзакций",
     "View current month": "Посмотреть текущий месяц",
     "View previous month": "Посмотреть предыдущий месяц",
     "View schedule": "Посмотреть расписание",

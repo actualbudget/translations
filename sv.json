@@ -1563,7 +1563,6 @@
     "Usually we automatically post transactions for these, but you are offline or syncing failed. In order to avoid duplicate transactions, we let you choose whether or not to create transactions for these schedules.": "Vi laddar vanligtvis upp överföringar för dessa automatiskt, men du är offline eller så misslyckades synkroniseringen. För att undvika dubbletter av överföringar låter vi dig välja om du vill skapa överföringar för dessa scheman.",
     "Version {{latestVersion}} of Actual was recently released.": "Version {{latestVersion}} av Actual släpptes nyligen.",
     "View": "Vy",
-    "View {{name}} transactions": "Visa {{name}} överföringar",
     "View current month": "Visa nuvarande månad",
     "View file list": "Visa fillista",
     "View next month": "Visa nästa månad",

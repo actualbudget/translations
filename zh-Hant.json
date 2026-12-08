@@ -925,7 +925,6 @@
     "This cannot be changed later. See <2>Accounts Overview</2> for more information.": "此設定之後無法變更。詳情請參閱 <2>帳戶總覽</2>。",
     "Transfer to category": "轉移至類別",
     "Transferred {{amount}} to {{categoryName}}": "已轉移 {{amount}} 至 {{categoryName}}",
-    "View {{name}} transactions": "檢視 {{name}} 的交易",
     "Repair transactions": "修復交易",
     "Custom length": "自訂長度",
     "Mark as completed": "標記為已完成",
