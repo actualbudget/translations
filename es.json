@@ -398,7 +398,7 @@
     "Covered {{toCategoryName}} overspending from {{fromCategoryName}}.": "Sobre gasto de {{toCategoryName}} cubierto desde {{fromCategoryName}}.",
     "Custom Report:": "Reporte Personalizado:",
     "Deposit": "Ingreso",
-    "<0>Export</0> your data as a zip file containing <3>db.sqlite</3> and <5>metadata.json</5> files. It can be imported into another Actual instance by closing an open file (if any), then clicking the \"Import file\" button, then choosing \"Actual.\"": "<0>Exporta</0> tus datos como un archivo zip que contiene archivos <3>db.sqlite</3> y <5>metadata.json</5>. Para importarlo en otra instancia de Actual, si tienes algún archivo abierto, ciérralo. Luego, haz clic en el botón \"Importar archivo\" y selecciona \"Actual\".",
+    "<0>Export</0> your data as a zip file containing <3>db.sqlite</3> and <5>metadata.json</5> files. It can be imported into another Actual instance by closing an open file (if any), then clicking the \"Import file\" button, then choosing \"Actual.\"": "<0>Exporta</0> tus datos como un archivo zip que contiene archivos <3>db.sqlite</3> y <5>metadata.json</5>. Para importarlo en otra instancia de Actual, si tienes algún archivo abierto, ciérralo. Luego, haz clic en el botón \"Importar archivo\" y selecciona \"Actual.\"",
     "Change this username with caution; it is the server owner.": "Cambia este nombre de usuario con cuidado; es el dueño del servidor.",
     "Empty": "Vacío",
     "Import my budget": "Importar mi presupuesto",
