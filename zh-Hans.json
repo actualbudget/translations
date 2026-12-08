@@ -1598,5 +1598,16 @@
     "Every month gets its own budget. Use the month picker to move between months, and the calendar icons on the left to choose how many months are shown side by side.": "每个月都有独立的预算。使用月份选择器切换月份，并点击左侧的日历图标，选择并排显示的月份数。",
     "Expand {{section}}": "展开 {{section}}",
     "Expand all groups": "展开所有分组",
-    "Export as CSV": "导出为 CSV"
+    "Export as CSV": "导出为 CSV",
+    "A hidden tag with this name already exists.": "已经存在一个同名的隐藏标签。",
+    "A percentage decrease must be under 100% and an increase at most 1000%.": "减少幅度必须小于 100%，增加幅度最多为 1000%。",
+    "A single withdrawal at an age, on top of that year's spending - a house deposit, a car, a pension's tax-free lump sum. The amount is what you receive after tax, in today's money, and each one has its own tax setting rather than the pot's.<1></1><2></2>The withdrawal rule and the minimum spending never adjust it, but your pots are smaller afterwards, so a rule may react in later years. A lump sum the accessible pots can't fund fails the plan, like unfunded spending.": "在指定年龄进行的一次性提款，金额另计于当年的支出之外，例如购房首付、购车款或养老金免税一次性领取金额。此金额为按当前币值计算的税后实收金额；每笔提款单独设置税务规则，不沿用资金池的设置。<1></1><2></2>提款规则和最低支出都不会调整这笔金额，但提款后资金池余额会减少，因此规则可能在之后的年份作出反应。如果可用资金池无法支付这笔一次性款项，计划将判定为失败，与支出资金不足的情况相同。",
+    "A yearly percentage of the pot's end-of-year balance - e.g. fund or platform charges.": "按资金池年末余额计算的年度百分比费用，例如基金或平台费用。",
+    "Account ID of the parent transaction in split rules. Empty when absent.": "拆分规则中父交易的账户 ID；不存在时为空。",
+    "Actual could not check whether going back to the previous storage is possible. Open the budget again to check once more.": "Actual 无法检查是否可以恢复到之前的存储方式。请重新打开预算并再次检查。",
+    "Add a trend line per series (line graphs only)": "为每个数据系列添加趋势线（仅适用于折线图）",
+    "Add an investment pot first - contributions are paid into a pot.": "请先添加投资资金池；投入的资金会存入资金池。",
+    "Add band": "添加税率档",
+    "Add end of month cleanup": "添加月末清理",
+    "Add investment phase": "添加投资阶段"
 }
