@@ -1953,7 +1953,7 @@
     "Account balance as of the date of the transaction, excluding the transaction amount. Use for calculations and comparisons.\n\nExample: =IF(balance < 0, \"Negative Balance\", \"Positive Balance\")": "Saldo de la cuenta a la fecha de la transacción, sin incluir el importe. Úselo para cálculos y comparaciones.\n\nEjemplo: =SI(saldo < 0; \"Saldo negativo\"; \"Saldo positivo\")",
     "Account group": "Grupo de cuentas",
     "Account name": "Nombre de la cuenta",
-    "<0>Update Actual to see the latest notifications.</0> This version can't read the newest notifications format.": "<0>Actualiza Actual para ver las notificaciones más recientes.</0> Esta versión no puede leer el nuevo formato de notificaciones.",
+    "<0>Update Actual to see the latest notifications.</0> This version can't read the newest notifications format.": "<0>Actualiza Actual para ver las notificaciones más recientes.</0> Esta versión no puede leer el formato de las notificaciones más nuevas.",
     "(decreased by {{amount}} per week)": "(reducido en {{amount}} cada semana)",
     "(increased by {{amount}} per week)": "(aumentado en {{amount}} cada semana)",
     "Opening balance with extracted parameters from {{queryName}}.": "Saldo inicial con los parámetros extraídos de {{queryName}}.",
