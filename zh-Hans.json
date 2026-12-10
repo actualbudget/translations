@@ -1608,5 +1608,21 @@
     "Add an investment pot first - contributions are paid into a pot.": "请先添加投资资金池；投入的资金会存入资金池。",
     "Add band": "添加税率档",
     "Add end of month cleanup": "添加月末清理",
-    "Add investment phase": "添加投资阶段"
+    "Add investment phase": "添加投资阶段",
+    "Add line": "添加行",
+    "Add long-term goal": "添加长期目标",
+    "Add one-off withdrawal": "添加一次性提款",
+    "Add phase": "添加阶段",
+    "Add pot": "添加资金池",
+    "Add to a pool": "添加到资金池",
+    "Additional values": "其他值",
+    "Adjust by inflation": "按通货膨胀率调整",
+    "Adjust spending with inflation": "根据通货膨胀调整支出",
+    "Adjustment": "调整",
+    "Adjustment out of range": "调整值超出范围",
+    "Adjustment per week": "每周调整",
+    "Advanced": "高级",
+    "Age {{age}} is outside the plan (ages {{currentAge}} to {{lastAge}}), so this is never taken.": "{{age}} 岁不在计划范围内（{{currentAge}} 至 {{lastAge}} 岁），因此不会在此时提款。",
+    "All <1>cover schedule</1> and <3>save by date</3> automations must use the same priority": "所有<1>补足定期交易</1>和<3>按日期储蓄</3>自动化都必须使用相同的优先级。",
+    "All changes": "所有更改"
 }
