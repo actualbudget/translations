@@ -3,7 +3,7 @@
     "<0>Envelope budgeting</0> (recommended) digitally mimics physical envelope budgeting system by allocating funds into virtual envelopes for different expenses. It helps track spending and ensure you don't overspend in any category.": "<0>Kirjekuoribudjetointi</0> (suositeltu) mallintaa digitaalisesti budjetointia oikeisiin kirjekuoriin jakamalla varoja virtuaalisiin kirjekuoriin eri kuluihin. Tämä auttaa seuraamaan kulutusta ja varmistamaan, että et ylikuluta missään kategoriassa.",
     "<0>Formatting</0> does not affect how budget data is stored, and can be changed at any time.": "<0>Muotoilu</0> ei vaikuta budjetin tietojen tallentamiseen, ja sitä voidaan muuttaa milloin tahansa.",
     "<0>End-to-end encryption</0> is not available when making an unencrypted connection to a remote server. You'll need to enable HTTPS on your server to use end-to-end encryption. This problem may also occur if your browser is too old to work with Actual.": "<0>Päästä päähän-salaus</0> ei ole käytössä salaamattomalla yhteydellä etäpalvelimeen. Sinun tulee ottaa HTTPS käyttöön käyttääksesi päästä päähän -salausta. Tämä virhe voi esiintyä myös selaimen ollessa liian vanha käyttääkseen Actualia.",
-    "{{displayMonth}} budget templates have been overwritten.": "Kuukauden {{displayMonth}} budjettimallit ylikirjoitettiin.",
+    "{{displayMonth}} budget templates have been overwritten.": "{{displayMonth}} budjettipohjat ylikirjoitettiin.",
     "(hidden)": "(piilotettu)",
     "(modified)": "(muokattu)",
     "(Optional)": "(Valinnainen)",
