@@ -1998,5 +1998,12 @@
     "Current quarter transactions": "Транзакції за поточний квартал",
     "Quick select": "Швидкий вибір",
     "Select by": "Спосіб вибору",
-    "Filters applied": "Фільтри застовано"
+    "Filters applied": "Фільтри застовано",
+    "Today · {{date}}": "Сьогодні · {{date}}",
+    "Successfully applied templates to {{count}} categories_one": "Шаблони успішно застосовано до {{count}} категорії",
+    "Successfully applied templates to {{count}} categories_other": "Successfully applied templates to {{count}} categories",
+    "Successfully applied templates to {{count}} categories_few": "Шаблони успішно застосовано до {{count}} категорій",
+    "Successfully applied templates to {{count}} categories_many": "Шаблони успішно застосовано до {{count}} категорій",
+    "Previous quarter": "Попередній квартал",
+    "Previous quarter transactions": "Транзакції за попередній квартал"
 }
