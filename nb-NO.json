@@ -643,7 +643,6 @@
     "If <2></2>{{allOrAny}} of these conditions match:": "Hvis <2></2>{{allOrAny}} av disse betingelsene matcher:",
     "If checked below, a rule will be created to do this rename while importing transactions.": "Hvis avhuket nedenfor, vil en regel opprettes for å gjøre denne omdøpingen under import av transaksjoner.",
     "If left empty, it will be updated from your OpenID provider on the user's login, if available there.": "Hvis tomt, oppdateres det fra din OpenID-leverandør ved brukerinnlogging, hvis tilgjengelig der.",
-    "If the automation UI isn't working for you, you can temporarily switch back to notes-based automations. Please let us know your feedback about what's not working on the <2>feedback issue</2>.": "Hvis automatiseringsgrensesnittet ikke fungerer for deg, kan du midlertidig bytte tilbake til notatbaserte automatiseringer. Gi oss gjerne tilbakemelding om hva som ikke fungerer på <2>tilbakemeldingssaken</2>.",
     "If the server is using a self-signed certificate <2>select it here</2>.": "Hvis serveren bruker et selvsignert sertifikat <2>velg det her</2>.",
     "If this error persists, please get <2>in touch</2> so it can be investigated.": "Hvis denne feilen vedvarer, ta gjerne <2>kontakt</2> slik at den kan undersøkes.",
     "If you can't update Actual at this time you can find the latest release at <2>app.actualbudget.org</2>. You can use it until your client is updated.": "Hvis du ikke kan oppdatere Actual akkurat nå, finner du siste utgivelse på <2>app.actualbudget.org</2>. Du kan bruke den til klienten din er oppdatert.",

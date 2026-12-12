@@ -506,7 +506,6 @@
     "Hide balance chart": "Skjul saldograf",
     "Hong Kong Dollar": "Hongkong-dollar",
     "I understand the risks, run Actual in the unsupported fallback mode": "Jeg forstår risiciene, start Actual i den ikke-understøttede fallback-tilstand",
-    "If the automation UI isn't working for you, you can temporarily switch back to notes-based automations. Please let us know your feedback about what's not working on the <2>feedback issue</2>.": "Hvis brugerfladen til automatisering ikke virker for dig, kan du skifte midlertidigt tilbage til notebaseret automatisering. <2>Fortæl os venligst,</2> hvad det er, der ikke virker.",
     "Imported Payee": "Importeret modtager",
     "Fixed {{count}} split transactions with non-null category._one": "Rettede {{count}} ikke-opdelt transaktion med en ikke-null-kategori.",
     "Fixed {{count}} split transactions with non-null category._other": "Rettede {{count}} ikke-opdelt transaktioner med en ikke-null-kategori.",
