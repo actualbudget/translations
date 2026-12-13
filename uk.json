@@ -1691,7 +1691,7 @@
     "A category group with name \"{{name}}\" already exists.": "Група категорії з назвою \"{{name}}\" вже існує.",
     "(decreased by {{amount}})": "(зменшено на {{amount}})",
     "(decreased by {{percent}}%)": "(зменшено на {{percent}}%)",
-    "↓ Declining": "↓ Погіршення",
+    "↓ Declining": "↓ Зниження",
     "<0><0>What is a Sankey plot?</0></0><1>A Sankey plot visualizes the flow of quantities between multiple categories, emphasizing the distribution and proportional relationships of data streams.</1><2><0>View options:</0></2><3><0><0><0>Spent:</0> Displays actual spending by category from transactions.</0><1><0>Budgeted:</0> Shows how your budget is allocated across categories.</1></0><1>Disclaimer:</1> A Sankey chart cannot directly represent negative numbers. In some cases, such as when funds are reallocated from categories with negative budgeting (e.g. using savings to cover overspending), the chart structure may differ from the main budget overview. As a result, some category totals and flows in this diagram may not exactly match the summary figures elsewhere in the app.</3>": "<0><0>Що таке діаграма Санкі?</0></0><1>Діаграма Санкі візуалізує потоки кількісних показників між кількома категоріями, відображаючи розподіл даних і пропорційні співвідношення між потоками.</1><2><0>Параметри перегляду:</0></2><3><0><0><0>Витрачено:</0> Відображає фактичні витрати за категоріями на основі транзакцій.</0><1><0>Заплановано в бюджеті:</0> Показує розподіл бюджету між категоріями.</1></0><1>Застереження:</1> Діаграма Санкі не підтримує безпосереднє відображення від’ємних чисел. У деяких випадках, наприклад, коли кошти перерозподіляються з категорій із від’ємним бюджетом (наприклад, використання заощаджень для покриття перевитрат), структура діаграми може відрізнятися від основного огляду бюджету. Через це підсумкові значення для деяких категорій і потоки коштів на діаграмі можуть дещо відрізнятися від підсумкових показників в інших розділах застосунку.</3>",
     "A balance cap on its own does nothing. Add a contributing automation (such as a fixed amount, save by date, or whatever is left) so the cap has something to clamp.": "Ліміт залишку саме по собі нічого не робить. Додайте допоміжну автоматизацію (наприклад, фіксовану суму, заощадження до певної дати або залишок коштів), щоб обмеження мало що утримувати.",
     "\"before\" or \"after\" (optional, uses app settings)": "«до» або «після» (необов'язково, використовує налаштування застосунку)",
@@ -2077,5 +2077,7 @@
     "{{name}}: {{amount}}": "{{name}}: {{amount}}",
     "{{value}} (historical)": "{{value}} (історичний)",
     "1 account needs attention": "1 рахунок потребує уваги",
-    "Account name": "Назва рахунку"
+    "Account name": "Назва рахунку",
+    "Set up": "Налаштувати",
+    "Link bank account": "Прив’язати банківський рахунок"
 }
