@@ -2073,5 +2073,9 @@
     "Spent:": "Витрачено:",
     "Exponent": "Експонента",
     "Divisor": "Дільник",
-    "Dividend": "Дивіденди"
+    "Dividend": "Дивіденди",
+    "{{name}}: {{amount}}": "{{name}}: {{amount}}",
+    "{{value}} (historical)": "{{value}} (історичний)",
+    "1 account needs attention": "1 рахунок потребує уваги",
+    "Account name": "Назва рахунку"
 }
