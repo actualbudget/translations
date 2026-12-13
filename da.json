@@ -1200,5 +1200,7 @@
     "{{count}} internal transfer occurrences have no net effect._one": "{{count}} intern overførsel har ingen netto effekt.",
     "{{count}} internal transfer occurrences have no net effect._other": "{{count}} interne overførelser har ingen netto effekt.",
     "{{count}} rules_one": "{{count}} regel",
-    "{{count}} rules_other": "{{count}} regler"
+    "{{count}} rules_other": "{{count}} regler",
+    "{{count}} scheduled transactions included in this date range_one": "{{count}} planlagte transaktion i dette datointerval",
+    "{{count}} scheduled transactions included in this date range_other": "{{count}} planlagte transaktioner i dette datointerval"
 }
