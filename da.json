@@ -1191,5 +1191,14 @@
     "{{amount}} remained locked in pots that had not reached their access age.": "{{amount}} forblev låst i beholdninger, der endnu ikke var nået den alder, hvor de kunne tilgås.",
     "{{categoryName}} budget copied until year end.": "{{categoryName}} budgettet kopieret indtil årets udgang.",
     "{{count}} scheduled transactions included_one": "{{count}} planlagt transaktion inkluderet",
-    "{{count}} scheduled transactions included_other": "{{count}} planlagte transaktioner inkluderet"
+    "{{count}} scheduled transactions included_other": "{{count}} planlagte transaktioner inkluderet",
+    "(decreased by {{amount}} per week)": "(nedsat med {{amount}} per uge)",
+    "(increased by {{amount}} per week)": "(hævet med {{amount}} per uge)",
+    "{{amount}} of that was one-off withdrawals.": "hvoraf {{amount}} var engangshævninger.",
+    "{{count}} accounts need attention_one": "{{count}} konto kræver opmærksomhed",
+    "{{count}} accounts need attention_other": "{{count}} konti kræver opmærksomhed",
+    "{{count}} internal transfer occurrences have no net effect._one": "{{count}} intern overførsel har ingen netto effekt.",
+    "{{count}} internal transfer occurrences have no net effect._other": "{{count}} interne overførelser har ingen netto effekt.",
+    "{{count}} rules_one": "{{count}} regel",
+    "{{count}} rules_other": "{{count}} regler"
 }
