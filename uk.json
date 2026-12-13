@@ -1632,7 +1632,7 @@
     "Monthly expenses:": "Щомісячні витрати:",
     "Monthly investment income:": "Щомісячний інвестиційний дохід:",
     "N/A": "N/A",
-    "Payee {{oldName}} renamed to {{newName}}": "Отримувача платежу {{oldName}} перейменовано на {{newName}}",
+    "Payee {{oldName}} renamed to {{newName}}": "Отримувача {{oldName}} перейменовано на {{newName}}",
     "Safe withdrawal rate (%)": "Рівень безпечного виведення (%)",
     "Schedule created successfully": "Розклад успішно створено",
     "Set amount for selected transactions": "Встановити суму для вибраних транзакцій",
@@ -2033,5 +2033,9 @@
     "No payee": "Немає отримувача",
     "Importing payees{{progress}}...": "Імпортування отримувачів{{progress}}...",
     "Importing payee locations{{progress}}...": "Імпортування локацій отримувачів{{progress}}...",
-    "Swap Payee and Memo": "Поміняти місцями отримувача та примітку"
+    "Swap Payee and Memo": "Поміняти місцями отримувача та примітку",
+    "{{count}} accounts need attention_one": "{{count}} рахунок потребує уваги",
+    "{{count}} accounts need attention_other": "{{count}} accounts need attention",
+    "{{count}} accounts need attention_few": "{{count}} рахунки потребують уваги",
+    "{{count}} accounts need attention_many": "{{count}} рахунків потребують уваги"
 }
