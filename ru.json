@@ -238,7 +238,6 @@
     "Close the current budget and open another": "Закрыть текущий бюджет и открыть другой",
     "Closed accounts": "Закрытые аккаунты",
     "Closed Accounts": "Закрытые Аккаунты",
-    "Closed accounts...": "Закрытые аккаунты..",
     "Closed: {{ accountName }}": "Закрыт: {{ accountName }}",
     "Closing...": "Закрытие..",
     "Cloud file ID is missing.": "Облачный ID файла отсутствует.",

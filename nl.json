@@ -65,7 +65,6 @@
     "Client secret cannot be empty": "Client secret mag niet leeg zijn",
     "Click the button below to reload and apply the update.": "Klik op de onderstaande knop om te herladen en de update toe te passen.",
     "Client ID": "Client ID",
-    "Closed accounts...": "Gesloten rekeningen...",
     "Closed: {{ accountName }}": "Gesloten: {{ accountName }}",
     "Closing...": "Sluiten...",
     "Cloud file ID is missing.": "Cloud-bestand ID ontbreekt.",

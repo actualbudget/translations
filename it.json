@@ -224,7 +224,6 @@
     "Clear transactions on import": "Cancella transazioni all'importazione",
     "Close the current budget and open another": "Chiudere il bilancio corrente e aprirne un altro",
     "Closed Accounts": "Conti chiusi",
-    "Closed accounts...": "Conti chiusi...",
     "Covered {{toCategoryName}} overspending from {{fromCategoryName}}.": "Coperta la spesa eccessiva di {{toCategoryName}} da {{fromCategoryName}}.",
     "before": "prima",
     "cleared": "verificato",

@@ -202,7 +202,6 @@
     "Close the current budget and open another": "Zatvoriť aktuálny rozpočet a otvoriť iný",
     "Closed accounts": "Zatvorené účty",
     "Closed Accounts": "Zatvorené Účty",
-    "Closed accounts...": "Zatvorené účty...",
     "Closed: {{ accountName }}": "Zatvorený: {{ accountName }}",
     "Closing...": "Zatváram...",
     "Cloud file ID is missing.": "Chýba ID cloudového súboru.",

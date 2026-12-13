@@ -280,7 +280,6 @@
     "Income:": "Dochód:",
     "Change how many days in advance of the scheduled date a scheduled transaction appears in the account ledger as upcoming.": "Zmień, na ile dni przed zaplanowaną datą zaplanowana transakcja pojawi się w rejestrze jako nadchodząca.",
     "Clear transactions on import": "Wyczyść transakcje przy imporcie",
-    "Closed accounts...": "Zamknięte konta...",
     "Configure OAuth2 provider": "Skonfiguruj dostawcę OAuth2",
     "Custom Report:": "Niestandardowy raport:",
     "Dashboard has been successfully imported. Don't like what you see? You can always press [ctrl+z](#undo) to undo.": "Dashboard został pomyślnie zaimportowany. Nie podoba ci się to, co widzisz? Zawsze możesz użyć [ctrl+z](#undo), aby to cofnąć.",
