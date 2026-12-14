@@ -2158,5 +2158,6 @@
     "Reset credentials before setting credentials for this budget file.": "Сбросьте учётные данные перед их настройкой для этого файла бюджета.",
     "Error when trying to contact SimpleFIN": "Ошибка при попытке связи с SimpleFIN",
     "See transfer account": "Посмотреть счёт перевода",
-    "Register": "Регистрация"
+    "Register": "Регистрация",
+    "Spent": "Потрачено"
 }
