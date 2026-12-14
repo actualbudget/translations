@@ -1632,5 +1632,14 @@
     "Evaluate a budget query using extracted parameters. Supply dimension, categories, and timeframe explicitly.": "Оцените бюджетный запрос с использованием извлеченных параметров. Укажите измерение, категории и временной интервал.",
     "There was a problem syncing your changes. Please confirm that your server is accessible.": "Произошла ошибка при синхронизации ваших изменений. Пожалуйста, убедитесь, что ваш сервер доступен.",
     "Custom CSS is active": "Пользовательский CSS активен",
-    "You must select a category": "Вы должны выбрать категорию"
+    "You must select a category": "Вы должны выбрать категорию",
+    "CSV OPTIONS": "НАСТРОЙКИ CSV",
+    "Every {{interval}} months on the {{dateFormatted}}": "Каждые {{interval}} месяцев, {{dateFormatted}} числа",
+    "Every {{interval}} years on {{dateFormatted}}": "Каждые {{interval}} лет {{dateFormatted}}",
+    "CSV FIELDS": "ПОЛЯ CSV",
+    "Expense Projection Type": "Метод прогнозирования расходов",
+    "Expenses categories": "Категории расходов",
+    "Exit reconciliation": "Закрыть сверку",
+    "Execute a query and return the number of matching rows.": "Выполнить запрос и вернуть количество соответствующих строк.",
+    "Execute the {{queryName}} query and return the number of matching rows.": "Выполнить запрос {{queryName}} и вернуть количество соответствующих строк."
 }
