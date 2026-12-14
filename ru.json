@@ -2322,5 +2322,7 @@
     "View next month": "Посмотреть следующий месяц",
     "Failed to delete schedule. Please try again.": "Не удалось удалить расписание. Попробуйте еще раз.",
     "Value": "Значение",
-    "Values": "Значения"
+    "Values": "Значения",
+    "Include current period": "Включая текущий период",
+    "Include current Year": "Включая текущий год"
 }
