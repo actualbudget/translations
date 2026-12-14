@@ -2325,5 +2325,17 @@
     "Values": "Значения",
     "Include current period": "Включая текущий период",
     "Include current Year": "Включая текущий год",
-    "YTD": "С начала года"
+    "YTD": "С начала года",
+    "{{count}} accounts need attention_one": "{{count}} счёт требует внимания",
+    "{{count}} accounts need attention_other": "{{count}} accounts need attention",
+    "{{count}} accounts need attention_few": "{{count}} счёта требуют внимания",
+    "{{count}} accounts need attention_many": "{{count}} счетов требуют внимания",
+    "1 account needs attention": "1 счёт требует внимания",
+    "Access to this folder was denied. This is usually caused by folder permissions, or by security software (such as ransomware protection or antivirus) blocking Actual. Allow Actual to use this folder, or choose a different folder below.": "Доступ к этой папке заблокирован. Обычно это связано с правами доступа к папке или с тем, что защитное ПО (например, антивирус или защита от программ-вымогателей) блокирует Actual. Разрешите Actual использовать эту папку или выберите другую ниже.",
+    "<0>Notifications aren't available right now.</0> Actual couldn't load them, which usually means you're offline. Everything else keeps working, and they'll load next time you're connected.": "<0>Уведомления сейчас недоступны.</0> Приложению Actual не удалось их загрузить — обычно это означает, что вы не в сети. Всё остальное продолжает работать, и они загрузятся, как только восстановится подключение.",
+    "<0>Update Actual to see the latest notifications.</0> This version can't read the newest notifications format.": "<0>Обновите Actual, чтобы увидеть последние уведомления.</0> Эта версия не поддерживает новый формат уведомлений.",
+    "Automatic syncing": "Автоматическая синхронизация",
+    "Changes": "Изменения",
+    "Configure": "Настроить",
+    "Your password was changed, but signing in failed. Please sign in again.": "Ваш пароль был изменен, но войти в систему не удалось. Пожалуйста, войдите снова."
 }
