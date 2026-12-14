@@ -2318,5 +2318,9 @@
     "Remove contribution": "Удалить вклад",
     "Starting principal amount": "Начальная основная сумма",
     "Macedonian Denar": "Македонский денар",
-    "Spent {{monthYearFormatted}}:": "Потрачено {{monthYearFormatted}}:"
+    "Spent {{monthYearFormatted}}:": "Потрачено {{monthYearFormatted}}:",
+    "View next month": "Посмотреть следующий месяц",
+    "Failed to delete schedule. Please try again.": "Не удалось удалить расписание. Попробуйте еще раз.",
+    "Value": "Значение",
+    "Values": "Значения"
 }
