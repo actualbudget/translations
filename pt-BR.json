@@ -1948,5 +1948,8 @@
     "Cover schedule": "Cobrir agendamento",
     "Divisor": "Divisor",
     "{{appName}} is a budgeting app that helps you understand exactly where your money goes. This short tour walks you through the basics. It only takes a couple of minutes, and you can leave at any time and replay it later from the Help menu.": "{{appName}} é um aplicativo de orçamento que te ajuda a entender exatamente aonde seu dinheiro vai. Esse curto tour te mostrará o básico. Ele demora apenas alguns minutos, e você pode sair a qualquer hora e revê-lo mais tarde pelo menu de Ajuda.",
-    "{{current}} of {{total}}": "{{current}} de {{total}}"
+    "{{current}} of {{total}}": "{{current}} de {{total}}",
+    "100% stocks": "100% ações",
+    "30% of scenarios stayed above this line.": "30% dos cenários permaneceram acima desta linha.",
+    "<0>Let's add your first account.</0> Accounts hold your transactions, like everyday spending, savings, credit cards, or cash. You can connect to your bank to import transactions automatically, or add them yourself.": "<0>Vamos adicionar sua primeira conta.</0> Contas armazenam suas transações, como gastos do dia a dia, poupanças, cartões de crédito, ou dinheiro. Você pode se conectar ao seu banco para importar transações automaticamente, ou adicioná-las você mesmo."
 }
