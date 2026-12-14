@@ -927,7 +927,7 @@
     "{{amount}} / month": "{{amount}} / месяц",
     "{{amount}} / week": "{{amount}} / неделя",
     "(decreased by {{amount}})": "(уменьшено на {{amount}})",
-    "(decreased by {{percent}}%)": "(умсеньшено на {{процент}}%)",
+    "(decreased by {{percent}}%)": "(уменьшено на {{percent}}%)",
     "(beta)": "(бета)",
     "% of income": "% от дохода",
     "A share of this month's or last month's income.": "Доля дохода за этот или прошлый месяц.",
@@ -1578,5 +1578,7 @@
     "Decimals": "Десятичные знаки",
     "{{count}} tags_one": "{{count}} тег",
     "{{count}} tags_few": "{{count}} тега",
-    "{{count}} tags_many": "{{count}} тегов"
+    "{{count}} tags_many": "{{count}} тегов",
+    "Closing balance with extracted parameters from {{queryName}}.": "Конечный баланс с извлечёнными параметрами из {{queryName}}.",
+    "Choose which columns appear in the transaction table and drag them into the order you prefer.": "Выберите, какие столбцы отображаются в таблице транзакций, и перетащите их в нужном порядке."
 }
