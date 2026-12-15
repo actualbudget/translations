@@ -2337,5 +2337,6 @@
     "Automatic syncing": "Автоматическая синхронизация",
     "Changes": "Изменения",
     "Configure": "Настроить",
-    "Your password was changed, but signing in failed. Please sign in again.": "Ваш пароль был изменен, но войти в систему не удалось. Пожалуйста, войдите снова."
+    "Your password was changed, but signing in failed. Please sign in again.": "Ваш пароль был изменен, но войти в систему не удалось. Пожалуйста, войдите снова.",
+    "Rate limit exceeded for this item. Please try again later.": "Превышен лимит запросов для этого элемента. Пожалуйста, попробуйте позже."
 }
