@@ -1497,7 +1497,7 @@
     "{{share}}% cash": "{{share}}% 现金",
     "{{share}}% stocks": "{{share}}% 股票",
     "{{stream}} pays <3><0>{{amount}}</0></3> a year, so no more than that - less any tax, unless Before tax is ticked - can be paid in from it.": "{{stream}} 每年支付 <3><0>{{amount}}</0></3>，因此从中支付的金额不能超过该数额——需扣除任何税款，除非勾选了“税前”——方可存入。",
-    "(decreased by {{amount}} per week)": "（每周{{amount}}减少）",
+    "(decreased by {{amount}} per week)": "(每周下降 {{amount}})",
     "{{currency1}} to {{currency2}}": "{{currency1}} 兑换为 {{currency2}}",
     "{{groupName}} budget templates have been applied.": "已应用“{{groupName}}”预算模板。",
     "{{groupName}} budgets copied until year end.": "已将“{{groupName}}”预算复制到年末。",
