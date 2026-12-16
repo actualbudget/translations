@@ -1788,7 +1788,6 @@
     "↓ Declining": "↓ Disminuyendo",
     "30 days": "30 días",
     "Automatically create transactions in the specified account": "Crear transacciones automáticamente en la cuenta especificada",
-    "Change category limit": "Cambiar límite de categoría",
     "Change granularity": "Cambiar grado de detalle",
     "Chilean Peso": "Peso chileno",
     "There was an error discovering the tags. Please try again.": "Se ha producido un error al detectar las etiquetas. Inténtalo de nuevo.",
@@ -1866,7 +1865,6 @@
     "Note: Some expenses could not be matched to income (spending exceeded income in this period)": "Nota: Algunos gastos no se han podido asociar a ingresos (los gastos superaron a los ingresos en este periodo)",
     "Sankey": "Sankey",
     "Sankey card": "Tarjeta de Sankey",
-    "Sankey report": "Informe de Sankey",
     "Show as percentages": "Mostrar como porcentajes",
     "Something went wrong loading this section.": "No se ha podido cargar esta sección.",
     "Sort all": "Ordenar todo",
@@ -2915,6 +2913,5 @@
     "weeks": "semanas",
     "What's new in Actual {{version}}": "Novedades de Actual {{version}}",
     "Withdrawn": "Retirado",
-    "All": "Todos",
     "Categories": "Categorías"
 }

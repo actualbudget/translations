@@ -1778,13 +1778,11 @@
     "Opening balance with extracted parameters from {{queryName}}.": "Ingående saldo med parametrar hämtade från {{queryName}}.",
     "Sum of budgeted amounts with extracted parameters from {{queryName}}.": "Summa av budgeterade belopp med parametrar hämtade från {{queryName}}.",
     "Sum of spending with extracted parameters from {{queryName}}.": "Summa av utgifter med parametrar hämtade från {{queryName}}.",
-    "Change category limit": "Ändra kategorigräns",
     "Change category sort order": "Ändra kategoriernas sorteringsordning",
     "No data available for this period. Try adding transactions or selecting a different period.": "Det finns inga data för den här perioden. Prova att lägga till transaktioner eller välja en annan period.",
     "No data available for this period. Try budgeting categories or selecting a different period.": "Det finns inga data för den här perioden. Prova att budgetera kategorier eller välja en annan period.",
     "Sankey": "Sankey",
     "Sankey card": "Sankey-kort",
-    "Sankey report": "Sankey-rapport",
     "Formula mode indicator": "Indikator för formelläge",
     "Sort all": "Sortera alla",
     "Sort per group": "Sortera per grupp",
@@ -2635,7 +2633,6 @@
     "Save up for a scheduled transaction.": "Spara ihop till en schemalagd transaktion.",
     "Tag List": "Tagglista",
     "Templating is deprecated and will be removed in a future release. Switch this action to a formula instead.": "Mallfunktionen är föråldrad och tas bort i en framtida version. Byt den här åtgärden till en formel i stället.",
-    "All": "Alla",
     "Group accounts in Spent view": "Gruppera konton i vyn Utgifter",
     "Note": "Anteckning",
     "has all tags": "har alla taggar",
@@ -3021,6 +3018,5 @@
     "Retain existing funds over the cap": "Behåll befintliga pengar över taket",
     "Save <1>{{amount}}</1> by {{month}}": "Spara <1>{{amount}}</1> till {{month}}",
     "Select cleanup": "Välj rensning",
-    "Show up to {{n}}": "Visa upp till {{n}}",
     "Floor & ceiling: {{rate}} of the accessible balance = {{amount}}, within {{floorPct}} below ({{floor}}) and {{ceilingPct}} above ({{ceiling}}) the planned amount.": "Golv och tak: {{rate}} av det tillgängliga saldot = {{amount}}, inom {{floorPct}} under ({{floor}}) och {{ceilingPct}} över ({{ceiling}}) det planerade beloppet."
 }

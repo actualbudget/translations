@@ -1810,7 +1810,6 @@
     "This account was not found in SimpleFIN. Try unlinking and relinking the account.": "No s'ha trobat aquest compte a SimpleFIN. Prova de desvincular i tornar a vincular el compte.",
     "TOTAL BUDGETED": "TOTAL PRESSUPOSTAT",
     "Weekday": "Dia feiner",
-    "Change category limit": "Canviar el límit de la categoria",
     "Change category sort order": "Canviar l'ordre de classificació de les categories",
     "Confirm Merge": "Confirmar la fusió",
     "Evaluate a budget query using extracted parameters. Supply dimension, categories, and timeframe explicitly.": "Avalua una consulta de pressupost utilitzant els paràmetres extrets. Indica explícitament la dimensió, les categories i el període.",
@@ -1821,6 +1820,5 @@
     "No data available for this period. Try budgeting categories or selecting a different period.": "No hi ha dades disponibles per a aquest període. Prova de pressupostar categories o seleccionar un període diferent.",
     "Only import transactions since:": "Importa només les transaccions des de:",
     "Sankey": "Sankey",
-    "Sankey card": "Targeta Sankey",
-    "Sankey report": "Informe Sankey"
+    "Sankey card": "Targeta Sankey"
 }
