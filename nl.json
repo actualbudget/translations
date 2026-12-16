@@ -1649,5 +1649,6 @@
     "Balance Forecast Report": "Rapport met balansprognose",
     "Boolean reconciled status. TRUE if transaction is reconciled, FALSE otherwise.": "Booleaanse afstemmingsstatus. TRUE als de transactie is afgestemd, anders FALSE.",
     "Budget {{percent}}% of available funds to budget last month": "Budget {{percent}}% van de beschikbare middelen ten opzichte van te budgetteren bedrag van vorige maand",
-    "(increased by {{amount}} per week)": "(gestegen met {{amount}} per week)"
+    "(increased by {{amount}} per week)": "(gestegen met {{amount}} per week)",
+    "Zero amount": "Bedrag: nul"
 }
