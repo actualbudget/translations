@@ -2925,5 +2925,7 @@
     "For the {{surplusPotName}} pot this is the money the plan didn't spend that year, saved into it before growth.": "Für den Topf {{surplusPotName}} ist dies das Geld, das der Plan in diesem Jahr nicht ausgegeben hat und das vor dem Wertzuwachs darin angespart wurde.",
     "You don't have the required permissions to configure all bank sync providers. You can set up Pluggy.ai because you are the owner of this budget file.": "Du hast nicht die erforderlichen Berechtigungen, um alle Anbieter für die Banksynchronisierung zu konfigurieren. Du kannst Pluggy.ai einrichten, da du der Eigentümer dieser Budgetdatei bist.",
     "You don't have the required permissions to configure bank sync providers. Please contact an Admin.": "Du hast nicht die erforderlichen Berechtigungen, um Anbieter für Banksynchronisierung zu konfigurieren. Bitte kontaktiere einen Administrator.",
-    "The sum of all fixed yearly costs on this pot - e.g. adviser or platform fees - charged at the end of each year.": "Die Summe aller festen jährlichen Kosten für diesen Topf - z.B. Berater- oder Plattformgebühren -, die am Ende jedes Jahres berechnet werden."
+    "The sum of all fixed yearly costs on this pot - e.g. adviser or platform fees - charged at the end of each year.": "Die Summe aller festen jährlichen Kosten für diesen Topf - z.B. Berater- oder Plattformgebühren -, die am Ende jedes Jahres berechnet werden.",
+    "{{groupName}} budgets have been set to last month's budgeted amounts.": "{{groupName}}-Budgets wurden auf die budgetierten Beträge des letzten Monats gesetzt.",
+    "App lock": "App-Sperre"
 }
