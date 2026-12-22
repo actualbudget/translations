@@ -1168,7 +1168,6 @@
     "Total of all income": "Всього доходів",
     "TOTAL DEPOSITS": "ВСЬОГО ВНЕСЕНО",
     "Toggle transactions between current and most recently selected transaction": "Перемкнути між поточною та останньою вибраною транзакцією",
-    "Toggle balance history": "Перемкнути історію балансу",
     "To enable end-to-end encryption, you need to create a key. We will generate a key based on a password and use it to encrypt from now on. <2>This requires a sync reset</2> and all other devices will have to revert to this version of your data. ": "Щоб увімкнути наскрізне шифрування, потрібно створити ключ. Ми створимо ключ на основі пароля і надалі використовуватимемо його для шифрування. <2>Це вимагатиме скидання синхронізації</2>, і всі інші пристрої повинні будуть синхронізуватися з цією версією даних. ",
     "This will generate a new key for encrypting your data. <2>This requires a sync reset</2> and all other devices will have to revert to this version of your data. Actual will take you through that process on those devices.": "Це створить новий ключ для шифрування ваших даних. <2>Це потребує скидання синхронізації</2>, і всі інші пристрої повинні будуть повернутися до цієї версії ваших даних. Actual проведе вас через цей процес на цих пристроях.",
     "This only affects how schedules are displayed and not how budget data is stored. It can be changed at any time.": "Це впливає лише на відображення розкладів, а не на збереження даних бюджету. Можна змінювати в будь-який момент.",

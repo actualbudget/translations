@@ -1382,7 +1382,6 @@
     "Split {{num}}": "Dividir {{num}}",
     "The payee <2>{{previousPayee}}</2> is not used by transactions any more. Would you like to merge it with <6>{{payee}}</6>?": "O beneficiário <2>{{previousPayee}}</2> não é mais usado em transações. Você gostaria de mesclá-lo com <6>{{payee}}</6>?",
     "THEN": "ENTÃO",
-    "Toggle balance history": "Alternar histórico de saldo",
     "Updated transaction. You can update it, import it again, or skip it.": "Transação atualizada. Você pode atualizá-la, importá-la novamente ou ignorá-la.",
     "Value for out rows, e.g: 'Credit'": "Valor para linhas de saída, ex: 'Entrada'",
     "Rule deleted successfully": "Regra excluída com sucesso",

@@ -1512,7 +1512,6 @@
     "To link your bank account, you will be redirected to a new page where GoCardless will ask to connect to your bank. GoCardless will not be able to withdraw funds from your accounts.": "Per vincular el teu compte bancari, se't redirigirà a una pàgina nova on GoCardless demanarà connectar al teu banc. GoCardless no podrà retirar fons dels teus comptes.",
     "To:": "Per a:",
     "Today": "Avui",
-    "Toggle balance history": "Activa/desactiva l'historial de saldos",
     "Toggle cleared status for selected transactions": "Activa/desactiva l'estat aprovat per a les transaccions seleccionades",
     "Toggle hidden categories": "Activa/desactiva les categories ocultes",
     "Toggle selection of current transaction": "Activa/desactiva la selecció de la transacció actual",
