@@ -451,7 +451,7 @@
     "Owner": "Eigenaar",
     "Move right when editing": "Naar rechts gaan bij bewerken",
     "OK": "OK",
-    "Remove": "Verwijderen",
+    "Remove": "Weghalen",
     "Owner:": "Eigenaar:",
     "Register": "Registreren",
     "Right": "Rechts",
@@ -942,7 +942,7 @@
     "You can also <2>force close</2> the account which will delete it and all its transactions permanently. Doing so may change your budget unexpectedly since money in it may vanish.": "Je kunt de rekening ook <2>geforceerd sluiten</2> waardoor de rekening en alle transacties permanent worden verwijderd. Als je dit doet, kan je budget onverwacht veranderen omdat er geld kan verdwijnen.",
     "You can import data from another Actual account or instance. First export your data from a different account, and it will give you a compressed file. This file is a simple zip file that contains the <1>db.sqlite</1> and <4>metadata.json</4> files.": "Je kunt gegevens importeren vanuit een andere Actual rekening of instantie. Exporteer eerst je gegevens vanuit een andere rekening en je krijgt een gecomprimeerd bestand. Dit bestand is een eenvoudig zip-bestand dat de bestanden <1>db.sqlite</1> en <4>metadata.json</4> bevat.",
     "Waiting on GoCardless...": "Wachten op GoCardless...",
-    "Transferring...": "Overschrijven...",
+    "Transferring...": "Wordt overgedragen…",
     "Unsaved report": "Niet opgeslagen rapport",
     "Fixed {{count}} splits with the wrong cleared flag._one": "{{count}} gesplitste transactie met de verkeerde Verwerkt-vlag verholpen.",
     "Fixed {{count}} splits with the wrong cleared flag._other": "{{count}} gesplitste transacties met de verkeerde Verwerkt-vlag verholpen.",
@@ -1649,5 +1649,10 @@
     "Budget {{percent}}% of available funds to budget last month": "Budget {{percent}}% van de beschikbare middelen ten opzichte van te budgetteren bedrag van vorige maand",
     "(increased by {{amount}} per week)": "(gestegen met {{amount}} per week)",
     "Zero amount": "Bedrag: nul",
-    "(empty)": "(leeg)"
+    "(empty)": "(leeg)",
+    "Without this, spending before the target month leaves a gap that the next month's contribution has to make up. Turn this on to tell Actual spending is expected from a chosen month onwards, so it doesn't budget more to recover the shortfall.": "Zonder deze instelling ontstaat er bij uitgaven vóór de doelmaand een tekort dat door de bijdrage van de volgende maand moet worden aangevuld. Schakel deze optie in om aan te geven dat er vanaf een bepaalde maand daadwerkelijke uitgaven worden verwacht, zodat er geen extra bedrag wordt begroot om het tekort aan te vullen.",
+    "There was an error creating the tag. Please try again.": "Er is een fout opgetreden bij het aanmaken van de tag. Probeer het nog eens.",
+    "There was an error discovering the tags. Please try again.": "Er is een fout opgetreden bij het zoeken naar de tags. Probeer het nog eens.",
+    "There was an error hiding the tags. Please try again.": "Er is een fout opgetreden bij het verbergen van de tags. Probeer het nog eens.",
+    "Toggle cleared status for selected transactions": "De status ‘gewist’ voor geselecteerde transacties in- of uitschakelen"
 }
