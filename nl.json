@@ -1659,5 +1659,6 @@
     "{{count}} internal transfer occurrences have no net effect._one": "{{count}} interne overboeking heeft geen netto effect.",
     "{{count}} internal transfer occurrences have no net effect._other": "{{count}} interne overboekingen hebben geen netto effect.",
     "{{count}} lines could not be read. Fix them to switch this category back to notes._one": "{{count}} regel kon niet worden gelezen. Repareer de regel om hem weer om te zetten in notities.",
-    "{{count}} lines could not be read. Fix them to switch this category back to notes._other": "{{count}} regels konden niet worden gelezen. Repareer deze regels om ze weer om te zetten in notities."
+    "{{count}} lines could not be read. Fix them to switch this category back to notes._other": "{{count}} regels konden niet worden gelezen. Repareer deze regels om ze weer om te zetten in notities.",
+    "Age of Money": "Geldleeftijd"
 }
