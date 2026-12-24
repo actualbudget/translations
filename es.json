@@ -2962,5 +2962,11 @@
     "Syncing disabled for this file": "Sincronización desactivada para este archivo",
     "Syncing…": "Sincronizando…",
     "Year to date transactions": "Transacciones del año hasta la fecha",
-    "Select month": "Seleccionar mes"
+    "Select month": "Seleccionar mes",
+    "\"{{name}}\" already exists, try \"{{suggestedName}}\" instead": "\"{{name}}\" ya existe, pruebe con \"{{suggestedName}}\" en su lugar",
+    "{{column}}, sorted ascending": "{{column}}, ordenado ascendente",
+    "{{column}}, sorted descending": "{{column}}, ordenado descendente",
+    "{{count}} accounts_one": "{{count}} cuenta",
+    "{{count}} accounts_other": "{{count}} cuentas",
+    "{{count}} accounts_many": "{{count}} cuentas"
 }
