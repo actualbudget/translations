@@ -1910,7 +1910,6 @@
     "These features are not fully tested and may not work as expected. THEY MAY CAUSE IRRECOVERABLE DATA LOSS. They may do nothing at all. Only enable them if you know what you are doing.": "Ці функції не були повністю протестовані й можуть працювати не так, як очікується. ВОНИ МОЖУТЬ ПРИЗВЕСТИ ДО НЕЗВОРОТНОЇ ВТРАТИ ДАНИХ. Також вони можуть узагалі не працювати. Вмикайте їх лише в тому разі, якщо чітко розумієте, що робите.",
     "Give feedback": "Надати відгук",
     "Deprecated: this feature will be removed in a future release. Use Excel formula mode (Rule formulae) instead.": "Застаріла функція: її буде видалено в одному з наступних оновлень. Натомість використовуйте режим формул Excel (формули Правил).",
-    "Mobile calculator": "Мобільний калькулятор",
     "Balance Forecast Report": "Звіт Прогноз балансу",
     "Sankey": "Санкі",
     "Sankey card": "Картка Санкі",

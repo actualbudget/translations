@@ -1891,7 +1891,6 @@
     "Increase": "Erhöhung",
     "Long-term goal": "Langfristiges Ziel",
     "Missing authorization parameters.": "Fehlende Autorisierungsparameter.",
-    "Mobile calculator": "Mobiler Taschenrechner",
     "No automations yet": "Noch keine Automatisierungen",
     "Payee ID (string). The ID of the payee.\n\nExample: =CONCATENATE(\"Payment to \", payee)": "Zahlungsempfänger-ID (String). Die ID des Zahlungsempfängers.\n\nBeispiel: =CONCATENATE(\"Zahlung an \", payee)",
     "You can close this window and try again.": "Du kannst dieses Fenster schließen und es erneut versuchen.",
