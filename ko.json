@@ -5,7 +5,7 @@
     "{{count}} associated rules_other": "{{count}}개 관련 규칙",
     "(hidden)": "(숨김)",
     "(none)": "(없음)",
-    "(+{{numHiddenPayees}} more)": "(+{{numHiddenPayees}}개 더보기)",
+    "(+{{numHiddenPayees}} more)": "(+{{numHiddenPayees}}개 더 보기)",
     "(No payee)": "(거래처 없음)",
     "(deleted)": "(삭제됨)",
     "(modified)": "(수정됨)",
@@ -126,5 +126,6 @@
     "<0><0>How is cash flow calculated?</0></0><1>Cash flow shows the balance of your budgeted accounts over time, and the amount of expenses/income each day or month. Your budgeted accounts are considered to be \"cash on hand,\" so this gives you a picture of how available money fluctuates.</1>": "<0><0>현금 흐름은 어떻게 계산되나요?</0></0><1>현금 흐름은 시간에 따른 예산 계좌의 잔액과 매일 또는 매월 발생하는 수입/지출 금액을 보여줍니다. 예산 계좌는 \\\"보유 현금\\\"으로 간주되므로, 사용 가능한 자금의 변동 추이를 파악할 수 있습니다.</1>",
     "{{years}} years": "{{years}}년",
     "(decreased by {{amount}} per week)": "(매주 {{amount}}씩 감소)",
-    "(increased by {{amount}} per week)": "(매주 {{amount}}씩 증가)"
+    "(increased by {{amount}} per week)": "(매주 {{amount}}씩 증가)",
+    ":root {\n  --color-sidebarItemSelected: #007bff;\n}": ":root {\n  --color-sidebarItemSelected: #007bff;\n}"
 }
