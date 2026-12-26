@@ -2,7 +2,7 @@
     "(after weekend)": "(주말 이후)",
     "(before weekend)": "(주말 이전)",
     "(please select)": "(선택하세요)",
-    "{{count}} associated rules_other": "{{count}}개 관련 규칙",
+    "{{count}} associated rules_other": "연결된 규칙 {{count}}개",
     "(hidden)": "(숨김)",
     "(none)": "(없음)",
     "(+{{numHiddenPayees}} more)": "(+{{numHiddenPayees}}개 더 보기)",
