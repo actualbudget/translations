@@ -127,5 +127,8 @@
     "{{years}} years": "{{years}}년",
     "(decreased by {{amount}} per week)": "(매주 {{amount}}씩 감소)",
     "(increased by {{amount}} per week)": "(매주 {{amount}}씩 증가)",
-    ":root {\n  --color-sidebarItemSelected: #007bff;\n}": ":root {\n  --color-sidebarItemSelected: #007bff;\n}"
+    ":root {\n  --color-sidebarItemSelected: #007bff;\n}": ":root {\n  --color-sidebarItemSelected: #007bff;\n}",
+    "{{appName}} is a budgeting app that helps you understand exactly where your money goes. This short tour walks you through the basics. It only takes a couple of minutes, and you can leave at any time and replay it later from the Help menu.": "내 돈이 정확히 어디에 쓰이는지 파악하도록 도와주는 가계부 앱, {{appName}}입니다. 이 짧은 투어에서 기본 사용법을 안내해 드립니다. 몇 분이면 충분하며, 언제든 중단했다가 나중에 도움말 메뉴에서 다시 볼 수 있습니다.",
+    "{{count}} accounts need attention_one": "{{count}} accounts need attention",
+    "{{count}} accounts need attention_other": "확인이 필요한 계좌 {{count}}개"
 }
