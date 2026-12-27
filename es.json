@@ -2467,7 +2467,6 @@
     "Off-budget accounts (like investments, loans, or your house) are tracked but not part of your spending budget.": "Las cuentas fuera del presupuesto (como inversiones, préstamos o su vivienda) se siguen, pero no forman parte de su presupuesto de gastos.",
     "One of: budgeted, spent, balance_start, balance_end, goal (string)": "Uno de: budgeted, spent, balance_start, balance_end, goal (cadena de texto)",
     "Open budget menu for {{groupName}} group": "Abrir menú de presupuesto para el grupo {{groupName}}",
-    "Open budget menu for {{groupName}} group, budgeted {{amount}}": "Abrir menú de presupuesto para el grupo {{groupName}}, presupuestado {{amount}}",
     "Other budgets in this browser already use the new storage. To go back to the previous storage for all of them, open one of those budgets and turn the new storage engine off under Settings → Advanced.": "Otros presupuestos de este navegador ya usan el nuevo almacenamiento. Para volver al almacenamiento anterior en todos ellos, abra uno de esos presupuestos y desactive el nuevo motor de almacenamiento en Preferencias → Avanzado.",
     "Refill automations must have a “Balance cap” automation added to use as the target.": "Las automatizaciones de recarga deben tener agregada una automatización de “Límite de saldo” para usarla como objetivo.",
     "Reset credentials before setting credentials for this budget file.": "Restablezca las credenciales antes de configurar las credenciales de este archivo de presupuesto.",
