@@ -1210,5 +1210,12 @@
     "{{count}} categories still run from their notes because a line could not be moved. Fix the line and it will move over the next time the budget opens._one": "{{count}} kategori bruger stadig deres noter, fordi en linje ikke kunne flyttes. Ret linjen, så flyttes den automatisk, næste gang budgettet åbnes.",
     "{{count}} categories still run from their notes because a line could not be moved. Fix the line and it will move over the next time the budget opens._other": "{{count}} kategorier bruger stadig deres noter, fordi en linje ikke kunne flyttes. Ret linjen, så flyttes den automatisk, næste gang budgettet åbnes.",
     "{{count}} lines could not be read. Fix them to switch this category back to notes._one": "{{count}} linje kunne ikke læses. Ret den for at skifte denne kategori tilbage til noter.",
-    "{{count}} lines could not be read. Fix them to switch this category back to notes._other": "{{count}} linjer kunne ikke læses. Ret dem for at skifte denne kategori tilbage til noter."
+    "{{count}} lines could not be read. Fix them to switch this category back to notes._other": "{{count}} linjer kunne ikke læses. Ret dem for at skifte denne kategori tilbage til noter.",
+    "{{appName}} is a budgeting app that helps you understand exactly where your money goes. This short tour walks you through the basics. It only takes a couple of minutes, and you can leave at any time and replay it later from the Help menu.": "{{appName}} er en budgetapp som hjælper dig med at gennemskue hvad der bliver af dine penge. Denne korte gennemgang hjælper til igennem det mest basale. Det varer kun et par minutter, og du kan stoppe når du vil og gentage senere fra menuen Hjælp.",
+    "{{count}} tags_one": "{{count}} tag",
+    "{{count}} tags_other": "{{count}} tags",
+    "{{displayMonth}} budgets have all been set to {{months}} month average.": "{{displayMonth}} budgetter er alle blevet sat til {{months}} måneds gennemsnit.",
+    "{{share}}% bonds": "{{share}}% obligationer",
+    "{{share}}% cash": "{{share}}% kontanter",
+    "{{share}}% stocks": "{{share}}% aktier"
 }
