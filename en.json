@@ -2841,6 +2841,7 @@
   "This file is larger than the maximum supported size of {{maxSizeMB}} MB, sorry! Visit https://actualbudget.org/contact/ for support.": "This file is larger than the maximum supported size of {{maxSizeMB}} MB, sorry! Visit https://actualbudget.org/contact/ for support.",
   "This file is not a cloud file": "This file is not a cloud file",
   "This file is not valid. Please select a .ynab4 file": "This file is not valid. Please select a .ynab4 file",
+  "This file is not valid. Please select a compressed ynab4 zip file.": "This file is not valid. Please select a compressed ynab4 zip file.",
   "This file is not valid. Please select a JSON file exported from nYNAB.": "This file is not valid. Please select a JSON file exported from nYNAB.",
   "This file is not valid. Please select an unencrypted archive of Actual data.": "This file is not valid. Please select an unencrypted archive of Actual data.",
   "This file is too large to import, sorry! Visit https://actualbudget.org/contact/ for support.": "This file is too large to import, sorry! Visit https://actualbudget.org/contact/ for support.",
