@@ -1217,5 +1217,15 @@
     "{{displayMonth}} budgets have all been set to {{months}} month average.": "{{displayMonth}} budgetter er alle blevet sat til {{months}} måneds gennemsnit.",
     "{{share}}% bonds": "{{share}}% obligationer",
     "{{share}}% cash": "{{share}}% kontanter",
-    "{{share}}% stocks": "{{share}}% aktier"
+    "{{share}}% stocks": "{{share}}% aktier",
+    "{{current}} of {{total}}": "{{current}} af {{total}}",
+    "{{days}} days": "{{days}} dage",
+    "{{max}}+": "{{max}}+",
+    "{{name}} (closed)": "{{name}} (lukket)",
+    "{{name}}: {{amount}}": "{{name}}: {{amount}}",
+    "{{provider}} menu": "{{provider}}-menu",
+    "{{stream}} pays <3><0>{{amount}}</0></3> a year, so no more than that - less any tax, unless Before tax is ticked - can be paid in from it.": "{{stream}} udbetaler <3><0>{{amount}}</0></3> om året, så maksimalt dette beløb – minus eventuel skat, medmindre \"Før skat\" er markeret – kan indbetales fra det.",
+    "{{title}} ({{changeCount}})": "{{title}} ({{changeCount}})",
+    "% of income": "% af indkomst",
+    "<0><0>How are \"Average\" and \"Spent Average MTD\" calculated?</0></0><1>They are both the average cumulative spending by day for the selected average range before the selected \"compare\" month.</1>": "<0><0>Hvordan beregnes \"Gennemsnit\" og \"Gennemsnitligt forbrug løbende måned\"?</0></0><1>Begge dele er det gennemsnitlige akkumulerede forbrug pr. dag for det valgte gennemsnitsinterval, der ligger forud for den valgte \"sammenligningsmåned\".</1>"
 }
