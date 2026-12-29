@@ -1200,5 +1200,15 @@
     "{{count}} rules_one": "{{count}} regel",
     "{{count}} rules_other": "{{count}} regler",
     "{{count}} scheduled transactions included in this date range_one": "{{count}} planlagte transaktion i dette datointerval",
-    "{{count}} scheduled transactions included in this date range_other": "{{count}} planlagte transaktioner i dette datointerval"
+    "{{count}} scheduled transactions included in this date range_other": "{{count}} planlagte transaktioner i dette datointerval",
+    "(empty)": "(tom)",
+    "(unknown)": "(ukendt)",
+    "{{column}}, sorted ascending": "{{column}}, sorteret stigende",
+    "{{column}}, sorted descending": "{{column}}, sorteret faldende",
+    "{{count}} accounts_one": "{{count}} konto",
+    "{{count}} accounts_other": "{{count}} konti",
+    "{{count}} categories still run from their notes because a line could not be moved. Fix the line and it will move over the next time the budget opens._one": "{{count}} kategori bruger stadig deres noter, fordi en linje ikke kunne flyttes. Ret linjen, så flyttes den automatisk, næste gang budgettet åbnes.",
+    "{{count}} categories still run from their notes because a line could not be moved. Fix the line and it will move over the next time the budget opens._other": "{{count}} kategorier bruger stadig deres noter, fordi en linje ikke kunne flyttes. Ret linjen, så flyttes den automatisk, næste gang budgettet åbnes.",
+    "{{count}} lines could not be read. Fix them to switch this category back to notes._one": "{{count}} linje kunne ikke læses. Ret den for at skifte denne kategori tilbage til noter.",
+    "{{count}} lines could not be read. Fix them to switch this category back to notes._other": "{{count}} linjer kunne ikke læses. Ret dem for at skifte denne kategori tilbage til noter."
 }
