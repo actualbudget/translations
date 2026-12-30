@@ -162,7 +162,7 @@
     "Import {{count}} transactions_other": "Tuo {{count}} tapahtumaa",
     "Show {{count}} unused payees_one": "Näytä {{count}} käyttämätön saaja",
     "Show {{count}} unused payees_other": "Näytä {{count}} käyttämätöntä saajaa",
-    "{{categoryName}} shortcuts": "Pikatoiminnot kategoriassa {{categoryName}}",
+    "{{categoryName}} shortcuts": "Pikanäppäimet kategoriassa {{categoryName}}",
     ":root {\n  --color-sidebarItemSelected: #007bff;\n}": ":root {\n  --color-sidebarItemSelected: #007bff;\n}",
     "<0>Export</0> your data as a zip file containing <3>db.sqlite</3> and <5>metadata.json</5> files. It can be imported into another Actual instance by closing an open file (if any), then clicking the \"Import file\" button, then choosing \"Actual.\"": "<0>Vie</0> datasi zip-tiedostoksi, joka sisältää <3>db.sqlite</3>- ja <5>metadata.json</5>-tiedostot. Se voidaan tuoda toiseen Actual-instanssiin sulkemalla avoin tiedosto (jos sellainen on), napsauttamalla sitten \"Tuo tiedosto\" -painiketta ja valitsemalla \"Actual\".",
     "<0>Reset budget cache</0> will clear all cached values for the budget and recalculate the entire budget. All values in the budget are cached for performance reasons, and if there is a bug in the cache you won't see correct values. There is no danger in resetting the cache. Hopefully you never have to do this.": "<0>Tyhjennä budjetin välimuisti</0> tyhjentää kaikki budjetin välimuistissa olevat arvot ja laskee koko budjetin uudelleen. Kaikki budjetin arvot tallennetaan välimuistiin suorituskykysyistä, ja jos välimuistissa on virhe, et näe oikeita arvoja. Välimuistin tyhjentäminen on riskitön toimenpide. Toivottavasti sinun ei koskaan tarvitse tehdä tätä.",
@@ -173,5 +173,15 @@
     "a fixed amount": "kiinteä summa",
     "<0>Move schedule </0><1></1><2> {{beforeOrAfter}} weekend</2>": "<0>Siirrä aikataulu</0><1></1><2> {{beforeOrAfter}} viikonlopuksi</2>",
     "Your browser doesn't support IndexedDB in this environment, a feature that Actual requires to run. This might happen if you are in private browsing mode. Please try a different browser or turn off private browsing.": "Selaimesi ei tue IndexedDB:tä tässä ympäristössä. Actual vaatii tämän ominaisuuden toimiakseen. Näin voi käydä, jos olet yksityisessä selaustilassa. Kokeile toista selainta tai poista yksityinen selaus käytöstä.",
-    "Your budget is hosted on a server, making it accessible for download on your devices.<1></1>Would you like to duplicate this budget for all your devices or keep it stored locally on this device?": "Budjettisi on isännöity palvelimella, joten se on ladattavissa laitteillesi.<1></1>Haluatko monistaa tämän budjetin kaikille laitteillesi vai säilyttää sen paikallisesti tällä laitteella?"
+    "Your budget is hosted on a server, making it accessible for download on your devices.<1></1>Would you like to duplicate this budget for all your devices or keep it stored locally on this device?": "Budjettisi on isännöity palvelimella, joten se on ladattavissa laitteillesi.<1></1>Haluatko monistaa tämän budjetin kaikille laitteillesi vai säilyttää sen paikallisesti tällä laitteella?",
+    "category": "kategoria",
+    "before": "ennen",
+    "Before amount": "Summa ennen",
+    "Belarusian Ruble": "Valko-Venäjän rupla",
+    "Brazilian Real": "Brasilian real",
+    "Budget {{percent}}% of available funds to budget last month": "Budjetoi {{percent}}% viime kuussa käytettävissä olevista varoista",
+    "Budget {{percent}}% of available funds to budget this month": "Budjetoi {{percent}}% tässä kuussa käytettävissä olevista varoista",
+    "Budget {{percent}}% of total income last month": "Budjetoi {{percent}}% viime kuun kaikista tuloista",
+    "Budget {{percent}}% of total income this month": "Budjetoi {{percent}}% tämän kuun kaikista tuloista",
+    "average": "keskimäärin"
 }
