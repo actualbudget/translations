@@ -183,5 +183,10 @@
     "Budget {{percent}}% of available funds to budget this month": "Budjetoi {{percent}}% tässä kuussa käytettävissä olevista varoista",
     "Budget {{percent}}% of total income last month": "Budjetoi {{percent}}% viime kuun kaikista tuloista",
     "Budget {{percent}}% of total income this month": "Budjetoi {{percent}}% tämän kuun kaikista tuloista",
-    "average": "keskimäärin"
+    "average": "keskimäärin",
+    "{{days}} days": "{{days}} päivää",
+    "↑ Improving": "↑ Nousussa",
+    "↓ Declining": "↓ Laskussa",
+    "→ Stable": "→ Tasainen",
+    "30 days": "30 päivää"
 }
