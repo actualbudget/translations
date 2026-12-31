@@ -2967,5 +2967,8 @@
     "{{column}}, sorted descending": "{{column}}, ordenado descendente",
     "{{count}} accounts_one": "{{count}} cuenta",
     "{{count}} accounts_other": "{{count}} cuentas",
-    "{{count}} accounts_many": "{{count}} cuentas"
+    "{{count}} accounts_many": "{{count}} cuentas",
+    "Balance {{amount}}, {{label}}": "Saldo {{amount}}, {{label}}",
+    "has none of tags": "no tiene ninguna de las etiquetas",
+    "Negative amount": "Monto negativo"
 }
