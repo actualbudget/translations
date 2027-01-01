@@ -1927,5 +1927,6 @@
     "{{count}} accounts need attention_one": "{{count}} compte a besoin d'attention",
     "{{count}} accounts need attention_other": "{{count}} comptes ont besoin d'attention",
     "{{count}} accounts need attention_many": "{{count}} comptes ont besoin d'attention",
-    "Skip tour": "Passer la visite"
+    "Skip tour": "Passer la visite",
+    "How far in advance this schedule appears as upcoming": "À quel point à l'avance ce calendrier apparaît comme à venir"
 }
