@@ -1660,5 +1660,8 @@
     "{{count}} internal transfer occurrences have no net effect._other": "{{count}} interne overboekingen hebben geen netto effect.",
     "{{count}} lines could not be read. Fix them to switch this category back to notes._one": "{{count}} regel kon niet worden gelezen. Repareer de regel om hem weer om te zetten in notities.",
     "{{count}} lines could not be read. Fix them to switch this category back to notes._other": "{{count}} regels konden niet worden gelezen. Repareer deze regels om ze weer om te zetten in notities.",
-    "Age of Money": "Geldleeftijd"
+    "Age of Money": "Geldleeftijd",
+    "\"{{name}}\" already exists, try \"{{suggestedName}}\" instead": "“{{name}}” is al in gebruik, probeer misschien “{{suggestedName}}”",
+    "(unknown)": "(Onbekend)",
+    "{{amount}} remained locked in pots that had not reached their access age.": "Het bedrag {{amount}} blijft vergrendeld in de potjes die hun ontgrendel leeftijd nog niet hebben bereik."
 }
